@@ -1,4 +1,4 @@
-PicoCalc Logo is heavily influenced by Berkley Logo, so make resources will just work.
+PicoCalc Logo borrows from a couple of Logo dialects, however, basic logo and turtle graphics from the follow books should work without or minor modifications. 
 
 # Beginning Lego
 - [Primarily Logo](https://archive.org/details/primarilylogo/page/n37/mode/2up) by Donna Bearden, Kathleen Martin & Brad Foster
