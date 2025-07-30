@@ -1,0 +1,18 @@
+PicoCalc Logo is heavily influenced by Berkley Logo, so make resources will just work.
+
+## Beginning Lego:
+- [Primarily Logo](https://archive.org/details/primarilylogo/page/n37/mode/2up) by Donna Bearden, Kathleen Martin & Brad Foster
+- [Logo for Kids: An Introduction](https://www.snee.com/logo/logo4kids.pdf) by Bob DuCharme
+- [The Great Logo Adventure](https://softronix.com/download/tgla.zip) by Jim Muller
+- [Introducing LOGO](https://archive.org/details/tibook_introducing-logo/) by Peter Ross
+
+## Advanced Logo
+- [LogoWorks: Challenging Programs in Logo](https://logothings.github.io/logothings/logoworks/Home.html) by Cynthia Solomon, Margaret Minsky and Brian Harvey
+- Computer Science Logo Style
+  - [Volume 1: Symbolic Computing](https://people.eecs.berkeley.edu/~bh/v1-toc2.html) (For purchase from [MIT Press](https://mitpress.mit.edu/9780262581486/computer-science-logo-style-volume-1/))
+  - [Volume 2: Advanced Techniques](https://people.eecs.berkeley.edu/~bh/v2-toc2.html) (For purchase from [MIT Press](https://mitpress.mit.edu/9780262581493/computer-science-logo-style-volume-2/))
+  - [Volume 3: Beyond Programming](https://people.eecs.berkeley.edu/~bh/v3-toc2.html) (For purchase from [MIT Press](https://mitpress.mit.edu/9780262581509/computer-science-logo-style-volume-3/))
+
+## About Logo
+- [Mindstorms](http://worrydream.com/refs/Papert%20-%20Mindstorms%201st%20ed.pdf) by Seymour Papert
+- [Logo Philosophy and Implementation](http://www.microworlds.com/support/logo-philosophy-implementation.html) by Seymour Papert, Clotilde Fonseca, Geraldine Kozberg and Michael Tempel, Sergei Soprunov and Elena Yakovleva, Horacio C. Reggini, Jeff Richardson, Maria Elizabeth B. Almeida, David Cavallo
