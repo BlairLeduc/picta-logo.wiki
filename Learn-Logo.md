@@ -1,6 +1,6 @@
 PicoCalc Logo borrows from a couple of Logo dialects, however, basic logo and turtle graphics from the follow books should work without or minor modifications. 
 
-# Beginning Lego
+# Beginning Logo
 - [Primarily Logo](https://archive.org/details/primarilylogo/page/n37/mode/2up) by Donna Bearden, Kathleen Martin & Brad Foster
 - [Logo for Kids: An Introduction](https://www.snee.com/logo/logo4kids.pdf) by Bob DuCharme
 - [The Great Logo Adventure](https://softronix.com/download/tgla.zip) by Jim Muller
