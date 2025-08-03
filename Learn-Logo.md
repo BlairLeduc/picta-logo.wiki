@@ -1,4 +1,4 @@
-PicoCalc Logo borrows from a couple of Logo dialects, however, basic logo and turtle graphics from the follow books should work without or minor modifications. 
+Picta Logo follows the LCSI dialect, however, basic logo and turtle graphics from the follow books should work without or minor modifications. 
 
 # Beginning Logo
 - [Primarily Logo](https://archive.org/details/primarilylogo/page/n37/mode/2up) by Donna Bearden, Kathleen Martin, Brad Foster
