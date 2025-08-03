@@ -13,5 +13,5 @@ True logo implementations derive from one of two main sources:
 - MIT Logo Group for the Texas Instruments 99/4
 - LCSI (Logo Computer Systems Inc.) starting with Apple Logo
 
-Either choice is valid, but I chose to use the LCSI dialect since this company is co-founded by Seymour Papert, who is one of the co-inventors of the Logo language, people from MIT and a couple of Canadians (which I am). 
+Either choice is valid, but I chose to use the **Logo Computer Systems Inc.** dialect since this company is co-founded by Seymour Papert, who is one of the co-inventors of the Logo language, people from MIT and a couple of Canadians (which I am). 
 
